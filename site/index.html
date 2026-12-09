@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой одностраничный сайт</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <!-- ================= ШАПКА ================= -->
+    <header class="header">
+        <!-- Логотип — ссылка на главную -->
+        <a href="#home" class="logo">
+            <img src="image/logo.png" alt="Логотип" class="logo__img"
+                 onerror="this.style.display='none'">
+            <span class="logo__text">MySite</span>
+        </a>
+
+        <!-- Навигация: 3 заголовка-раздела -->
+        <nav class="nav">
+            <a href="#section1" class="nav__link">Услуги</a>
+            <a href="#section2" class="nav__link">Цены</a>
+            <a href="#section3" class="nav__link">Контакты</a>
+        </nav>
+
+        <!-- Кнопки справа -->
+        <div class="auth">
+            <button class="authbtn authbtn--login">Войти</button>
+            <button class="authbtn authbtn--register">Регистрация</button>
+        </div>
+    </header>
+
+    <!-- ================= ОСНОВНАЯ ЧАСТЬ ================= -->
+    <main class="main" id="home">
+
+        <!-- ---------- Раздел 1: сетка 4x2 с кнопками ---------- -->
+        <section class="section" id="section1">
+            <h2 class="section__title">Наши направления</h2>
+
+            <div class="grid-buttons">
+                <button class="grid-btn">Веб-разработка</button>
+                <button class="grid-btn">Дизайн</button>
+                <button class="grid-btn">Маркетинг</button>
+                <button class="grid-btn">SEO</button>
+                <button class="grid-btn">Консалтинг</button>
+                <button class="grid-btn">Поддержка</button>
+                <button class="grid-btn">Аналитика</button>
+                <button class="grid-btn">Обучение</button>
+            </div>
+        </section>
+
+        <!-- ---------- Раздел 2: таблица услуг ---------- -->
+        <section class="section" id="section2">
+            <h2 class="section__title">Прайс-лист</h2>
+
+            <table class="price-table">
+                <thead>
+                    <tr>
+                        <th>Наименование услуги</th>
+                        <th>Цена, ₽</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Разработка лендинга</td>
+                        <td>25 000</td>
+                    </tr>
+                    <tr>
+                        <td>Настройка SEO</td>
+                        <td>12 000</td>
+                    </tr>
+                    <tr>
+                        <td>Дизайн логотипа</td>
+                        <td>7 500</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ---------- Раздел 3: форма обратной связи ---------- -->
+        <section class="section" id="section3">
+            <h2 class="section__title">Обратная связь</h2>
+
+            <form class="feedback-form" action="#" method="post">
+                <label class="form-field">
+                    <span class="form-field__label">Имя</span>
+                    <input class="form-field__input" type="text" name="name"
+                           placeholder="Ваше имя" required>
+                </label>
+
+                <label class="form-field">
+                    <span class="form-field__label">Email</span>
+                    <input class="form-field__input" type="email" name="email"
+                           placeholder="you@example.com" required>
+                </label>
+
+                <label class="form-field">
+                    <span class="form-field__label">Номер телефона</span>
+                    <input class="form-field__input" type="tel" name="phone"
+                           placeholder="+7 (_) _--">
+                </label>
+
+                <label class="form-field form-field--checkbox">
+                    <input type="checkbox" name="agree" required>
+                    <span>Согласен с политикой конфиденциальности</span>
+                </label>
+
+                <button class="form-submit" type="submit">Отправить</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ================= ПОДВАЛ ================= -->
+    <footer class="footer">
+        <div class="footer__contacts">
+            <a href="tel:+79991234567" class="footer__phone">+7 (999) 123-45-67</a>
+        </div>
+
+        <div class="footer__socials">
+            <a href="#" class="social-link" title="VK">
+                <img src="image/vk.png" alt="VK" onerror="this.replaceWith('VK')">
+            </a>
+            <a href="#" class="social-link" title="Telegram">
+                <img src="image/tg.png" alt="Telegram" onerror="this.replaceWith('TG')">
+            </a>
+            <a href="#" class="social-link" title="WhatsApp">
+                <img src="image/wa.png" alt="WhatsApp" onerror="this.replaceWith('WA')">
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
